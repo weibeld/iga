@@ -1,8 +1,8 @@
-# Ninja — Concept Doc
+# Iga — Concept Doc
 
 ## Goal
 
-A kanji dictionary that aggregates content from multiple reference works so that you can look up any kanji and see at a glance what each work says about it — its mnemonic, etymological analysis, component breakdown, keyword, etc.
+Aggregating kanji-related data that currently does not exist in a coherent digital form (e.g. may only exist in physical books) or is proprietary. The intended application for this is an improved kanji dictionary that includes a much wider range of information for each kanji (such as mnemonics), in particular for learning kanjis.
 
 ---
 
@@ -10,7 +10,7 @@ A kanji dictionary that aggregates content from multiple reference works so that
 
 - **Heisig** — *Remembering the Kanji*: keywords and mnemonics/stories
 - **Henshall** — *A Guide to Remembering Japanese Characters*: etymological analyses and mnemonics
-- **De Roo** — *2001 Kanji*: component analyses and De Roo codes
+- **De Roo** — *2001 Kanji*: component analyses and cross references (related kanji)
 - **Outlier Kanji Dictionary**: linguistic/etymological analyses
 - Possibly more
 
@@ -24,4 +24,4 @@ In the most extreme case: scanning owned physical copies and extracting data via
 
 ## Relation to Shiro
 
-Ninja is a potential downstream application of Shiro (the Japanese language data service). Shiro would provide the base kanji data layer (Unicode metadata, radical info, etc.); Ninja layers the aggregated reference-work content on top.
+Iga is an additional data source for Shiro (the Japanese language data service).
