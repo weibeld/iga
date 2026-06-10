@@ -1,4 +1,4 @@
-# Iga — Concept Doc
+# Inkbrush — Concept Doc
 
 ## Goal
 
@@ -24,4 +24,4 @@ In the most extreme case: scanning owned physical copies and extracting data via
 
 ## Relation to Shiro
 
-Iga is an additional data source for Shiro (the Japanese language data service).
+Inkbrush is an additional data source for Shiro (the Japanese language data service).
